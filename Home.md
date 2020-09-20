@@ -1,0 +1,1 @@
+Welcome to the ImgBB Java SDK wiki!
