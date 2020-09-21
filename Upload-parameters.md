@@ -11,9 +11,9 @@ UploadParameters params = new UploadParameters.Builder()
 
 To modify required and optional parameters you can use next builder methods:
 * **[REQUIRED]** `.apiKey("YOUR API KEY")` - Specifies the API key parameter.
-* **[REQUIRED]** `.imageBase64("BASE64 ENCODED IMAGE")` - Specifies the image parameter [encoded in *base64*](https://github.com/SoKnight/ImgBB-Java-SDK/wiki/Upload-parameters/_edit#image-to-base64-converting).
+* **[REQUIRED]** `.imageBase64("BASE64 ENCODED IMAGE")` - Specifies the image parameter [encoded in *base64*](https://github.com/SoKnight/ImgBB-Java-SDK/wiki/Upload-parameters#image-to-base64-converting).
 * `.imageName("NAME OF IMAGE")` - Specifies the remote image name parameter (just name, withoul a file extension).
-* `.expirationTime(ExpirationTime)` - Specifies the URLs expiration time as [`ExpirationTime`](https://github.com/SoKnight/ImgBB-Java-SDK/wiki/Upload-parameters/_edit#expiration-time) instance.
+* `.expirationTime(ExpirationTime)` - Specifies the URLs expiration time as [`ExpirationTime`](https://github.com/SoKnight/ImgBB-Java-SDK/wiki/Upload-parameters#expiration-time) instance.
 ```java
 UploadParameters params = new UploadParameters.Builder()
         .apiKey("API KEY")
